@@ -29,7 +29,7 @@ int tarsau_build_archive(const char *archive_path,
                          TarSauInputFile *files,
                          size_t file_count) {
     size_t section_size = 0;
-    for (size_t i = 0; i < file_count; ++i) {
+    for (size_t i =  0; i < file_count; ++i) {
         int record_len = snprintf(NULL,
                                   0,
                                   "|%s,%03o,%lu|",
